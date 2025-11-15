@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# UV stuff
+.uv/
+
+# Logs from the game
+game_state.jsonl
+game_events.jsonl
+
+# VS Code
+.vscode/
